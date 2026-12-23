@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-23
+
+First public release.
+
 ### Added
 
 - Project scaffolding cloned from the `*lib` family skeleton: packaging
@@ -43,4 +47,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   §13.4; the bench procedure lives in
   [`docs/hardware-test-day.md`](docs/hardware-test-day.md).
 
-[Unreleased]: https://github.com/GraysonBellamy/servomexlib/commits/main
+[Unreleased]: https://github.com/GraysonBellamy/servomexlib/compare/v0.1.0...main
+[0.1.0]: https://github.com/GraysonBellamy/servomexlib/releases/tag/v0.1.0
