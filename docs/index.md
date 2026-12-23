@@ -1,4 +1,5 @@
 ---
+seo_title: "servomexlib: Python Driver for Servomex Gas Analysers"
 description: Async Python driver for Servomex SERVOPRO 4000-series gas analysers — continuous-ASCII and Modbus RTU/ASCII behind one channel-oriented API.
 ---
 
