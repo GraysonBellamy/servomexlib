@@ -1,5 +1,7 @@
 # servomexlib
 
+**Documentation:** <https://servomexlib.graysonbellamy.dev/>
+
 > Async-first Python driver for **Servomex SERVOPRO 4000-series gas analysers**
 > (developed against a bench **4100D**), presenting one protocol-neutral,
 > channel-oriented API across the analyser's three communication modes.
@@ -18,8 +20,8 @@
 
 ## Status
 
-Early development. See [`docs/design.md`](docs/design.md) for the architecture
-and [`CHANGELOG.md`](CHANGELOG.md) for what has shipped so far.
+Early development. See the [design notes](https://servomexlib.graysonbellamy.dev/design/) for the architecture
+and the [changelog](https://github.com/GraysonBellamy/servomexlib/blob/main/CHANGELOG.md) for what has shipped so far.
 
 ## Installation
 
@@ -95,9 +97,9 @@ Each is `--fixture`-driveable for hardware-free use:
 | `servomex-capture` | Record to a sink at a fixed cadence |
 | `servomex-diag` | Loopback / tap / jitter diagnostics |
 
-See [`examples/capture_to_sqlite.py`](examples/capture_to_sqlite.py) for an
+See [`examples/capture_to_sqlite.py`](https://github.com/GraysonBellamy/servomexlib/blob/main/examples/capture_to_sqlite.py) for an
 end-to-end acquisition script.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/GraysonBellamy/servomexlib/blob/main/LICENSE).
